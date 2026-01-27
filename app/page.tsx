@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Building2, Store, Shield } from 'lucide-react'
 import Link from 'next/link'
+import Image from 'next/image'
 
 export default function Home() {
   const [selectedRole, setSelectedRole] = useState<string | null>(null)
@@ -42,9 +43,7 @@ export default function Home() {
       <header className="border-b border-border bg-card shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-full bg-primary flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg">EB</span>
-            </div>
+              <Image src="/ebonyi-state-logo.png" alt="EBSAA Logo" width={48} height={48} className="rounded-full" />
             <div>
               <h1 className="text-2xl font-bold text-foreground">EBSAA Portal</h1>
               <p className="text-sm text-muted-foreground">Salt of the Nation</p>

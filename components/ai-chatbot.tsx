@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState, useRef, useEffect } from 'react'
+import Image from 'next/image'
 import { useChat } from '@/context/chat-context'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -88,7 +89,7 @@ export function AIChatsbot() {
       {/* Header */}
       <div className="bg-primary text-primary-foreground px-4 py-3 flex items-center justify-between shrink-0">
         <div className="flex items-center gap-2">
-          <MessageCircle className="w-5 h-5" />
+          <Image src="/ebonyi-state-logo.png" alt="EBSAA Logo" width={20} height={20} className="w-5 h-5 rounded-full" />
           <h3 className="font-semibold">EBSAA Assistant</h3>
         </div>
         <div className="flex items-center gap-2">

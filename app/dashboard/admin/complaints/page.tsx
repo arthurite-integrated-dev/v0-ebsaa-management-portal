@@ -132,7 +132,7 @@ export default function ComplaintsPage() {
   }
 
   return (
-    <div className="space-y-6">
+    <div className="p-6 sm:p-8 space-y-8">
       {/* Header */}
       <div>
         <h1 className="text-3xl font-bold text-foreground flex items-center gap-2">
