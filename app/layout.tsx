@@ -8,22 +8,18 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'EBSAA Portal - Salt of the Nation',
+  title: 'Ebonyi State Signage and Advertisement Agency Management Portal',
   description: 'Ebonyi State Signage and Advertisement Agency Management Portal - Government signage permits, advertising licenses, and compliance management',
-  generator: 'v0.app',
+  generator: 'Arthurite Integrated',
   icons: {
     icon: [
       {
-        url: '/icon-light-32x32.png',
+        url: '/ebonyi-state-logo.png',
         media: '(prefers-color-scheme: light)',
       },
       {
-        url: '/icon-dark-32x32.png',
+        url: '/ebonyi-state-logo.png',
         media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
       },
     ],
     apple: '/apple-icon.png',
