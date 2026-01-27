@@ -23,7 +23,7 @@ export function Footer() {
             className="flex items-center gap-2 hover:opacity-80 transition"
           >
             <Image
-              src="/atr-logo.png"
+              src="/images/atr-logo.png"
               alt="Arthurite Integrated Logo"
               width={24}
               height={24}

@@ -52,7 +52,7 @@ export default function BillboardInventoryPage() {
   }
 
   return (
-    <div className="p-6 sm:p-8 space-y-8">
+    <div className="space-y-6">
       {/* Header */}
       <div>
         <h1 className="text-3xl font-bold text-foreground flex items-center gap-2">

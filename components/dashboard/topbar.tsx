@@ -56,7 +56,7 @@ export function Topbar({ onMenuClick, currentRole, onRoleChange }: TopbarProps) 
           </Button>
           <Link href="/" className="flex items-center gap-3 hover:opacity-90 transition">
             <Image
-              src="/ebonyi-state-logo.png"
+              src="/images/ebonyi-state-logo.png"
               alt="Ebonyi State Logo"
               width={40}
               height={40}
@@ -76,14 +76,14 @@ export function Topbar({ onMenuClick, currentRole, onRoleChange }: TopbarProps) 
 
         {/* Right Section - Role Switcher & Menu */}
         <div className="flex items-center gap-4">
-          {/* Switch Role */}
+          {/* Demo Role Switcher */}
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <Button
                 variant="outline"
                 className="text-sm font-semibold border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent"
               >
-                Switch Role
+                Demo Role Switcher
               </Button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end" className="w-48">
