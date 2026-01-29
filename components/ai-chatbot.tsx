@@ -84,12 +84,12 @@ export function AIChatsbot() {
   }
 
   return (
-    <div className="fixed bottom-6 right-6 bg-card border border-border rounded-lg shadow-xl w-full max-w-sm h-96 flex flex-col z-40 overflow-hidden">
+    <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 bg-card border border-border rounded-lg shadow-xl w-[calc(100vw-2rem)] sm:w-full sm:max-w-sm h-96 flex flex-col z-40 overflow-hidden">
       {/* Header */}
-      <div className="bg-primary text-primary-foreground px-4 py-3 flex items-center justify-between shrink-0">
-        <div className="flex items-center gap-2">
-          <MessageCircle className="w-5 h-5" />
-          <h3 className="font-semibold">EBSAA Assistant</h3>
+      <div className="bg-primary text-primary-foreground px-3 sm:px-4 py-2 sm:py-3 flex items-center justify-between shrink-0">
+        <div className="flex items-center gap-2 min-w-0">
+          <MessageCircle className="w-4 sm:w-5 h-4 sm:h-5 flex-shrink-0" />
+          <h3 className="font-semibold text-sm sm:text-base truncate">EBSAA Assistant</h3>
         </div>
         <div className="flex items-center gap-2">
           <Button
@@ -114,11 +114,11 @@ export function AIChatsbot() {
       {!isMinimized && (
         <>
           {/* Messages Container */}
-          <div className="flex-1 overflow-y-auto p-4 space-y-3">
+          <div className="flex-1 overflow-y-auto p-3 sm:p-4 space-y-3">
             {messages.length === 0 ? (
               <div className="flex flex-col items-center justify-center h-full text-center">
-                <MessageCircle className="w-12 h-12 text-muted-foreground mb-2 opacity-50" />
-                <p className="text-sm text-muted-foreground">Hi! I'm your EBSAA Assistant.</p>
+                <MessageCircle className="w-8 sm:w-12 h-8 sm:h-12 text-muted-foreground mb-2 opacity-50" />
+                <p className="text-xs sm:text-sm text-muted-foreground">Hi! I'm your EBSAA Assistant.</p>
                 <p className="text-xs text-muted-foreground mt-2">
                   Ask me about permits, revenue, compliance, or FAQs.
                 </p>
@@ -130,7 +130,7 @@ export function AIChatsbot() {
                   className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}
                 >
                   <div
-                    className={`max-w-xs px-3 py-2 rounded-lg text-sm ${
+                    className={`max-w-[85%] sm:max-w-xs px-2 sm:px-3 py-1 sm:py-2 rounded-lg text-xs sm:text-sm break-words ${
                       msg.role === 'user'
                         ? 'bg-primary text-primary-foreground rounded-br-none'
                         : 'bg-muted text-foreground rounded-bl-none'
@@ -143,9 +143,9 @@ export function AIChatsbot() {
             )}
             {isLoading && (
               <div className="flex justify-start">
-                <div className="bg-muted text-foreground px-3 py-2 rounded-lg rounded-bl-none flex items-center gap-2">
-                  <Loader2 className="w-4 h-4 animate-spin" />
-                  <span className="text-sm">Thinking...</span>
+                <div className="bg-muted text-foreground px-2 sm:px-3 py-1 sm:py-2 rounded-lg rounded-bl-none flex items-center gap-2">
+                  <Loader2 className="w-3 sm:w-4 h-3 sm:h-4 animate-spin flex-shrink-0" />
+                  <span className="text-xs sm:text-sm">Thinking...</span>
                 </div>
               </div>
             )}
@@ -153,8 +153,8 @@ export function AIChatsbot() {
           </div>
 
           {/* Input Area */}
-          <form onSubmit={handleSendMessage} className="border-t border-border p-3 shrink-0">
-            <div className="flex gap-2">
+          <form onSubmit={handleSendMessage} className="border-t border-border p-2 sm:p-3 shrink-0">
+            <div className="flex gap-1 sm:gap-2">
               <Input
                 value={input}
                 onChange={(e) => setInput(e.target.value)}

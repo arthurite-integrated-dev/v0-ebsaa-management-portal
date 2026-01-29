@@ -54,10 +54,10 @@ export default function Home() {
       </header>
 
       {/* Main Content */}
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-foreground mb-4">Ebonyi State Signage & Advertisement Agency</h2>
-          <p className="text-xl text-muted-foreground">Select your role to get started</p>
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-16">
+        <div className="text-center mb-8 sm:mb-12">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">Ebonyi State Signage & Advertisement Agency</h2>
+          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground">Select your role to get started</p>
         </div>
 
         {/* Role Selection Grid */}
@@ -73,11 +73,11 @@ export default function Home() {
                 onClick={() => setSelectedRole(role.id)}
               >
                 <CardHeader>
-                  <div className={`w-14 h-14 rounded-lg bg-gradient-to-br ${role.color} flex items-center justify-center mb-4`}>
-                    <IconComponent className="w-7 h-7 text-white" />
+                  <div className={`w-12 sm:w-14 h-12 sm:h-14 rounded-lg bg-gradient-to-br ${role.color} flex items-center justify-center mb-4`}>
+                    <IconComponent className="w-6 sm:w-7 h-6 sm:h-7 text-white" />
                   </div>
-                  <CardTitle className={role.textColor}>{role.title}</CardTitle>
-                  <CardDescription>{role.description}</CardDescription>
+                  <CardTitle className={`${role.textColor} text-lg sm:text-xl`}>{role.title}</CardTitle>
+                  <CardDescription className="text-xs sm:text-sm">{role.description}</CardDescription>
                 </CardHeader>
                 <CardContent>
                   <Button
@@ -98,24 +98,24 @@ export default function Home() {
         {/* Info Section */}
         <Card className="bg-card border border-border">
           <CardHeader>
-            <CardTitle>About EBSAA</CardTitle>
+            <CardTitle className="text-xl sm:text-2xl">About EBSAA</CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
-            <p className="text-foreground">
+            <p className="text-sm sm:text-base text-foreground">
               The Ebonyi State Signage and Advertisement Agency (EBSAA) is committed to promoting aesthetic excellence while regulating outdoor advertising and signage throughout the state.
             </p>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              <div className="p-4 bg-secondary rounded-lg">
-                <h4 className="font-semibold text-foreground mb-2">Government Oversight</h4>
-                <p className="text-sm text-muted-foreground">Comprehensive monitoring and revenue management</p>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-4">
+              <div className="p-3 sm:p-4 bg-secondary rounded-lg">
+                <h4 className="font-semibold text-foreground mb-2 text-sm sm:text-base">Government Oversight</h4>
+                <p className="text-xs sm:text-sm text-muted-foreground">Comprehensive monitoring and revenue management</p>
               </div>
-              <div className="p-4 bg-secondary rounded-lg">
-                <h4 className="font-semibold text-foreground mb-2">Advertiser Support</h4>
-                <p className="text-sm text-muted-foreground">Easy permit applications and marketplace access</p>
+              <div className="p-3 sm:p-4 bg-secondary rounded-lg">
+                <h4 className="font-semibold text-foreground mb-2 text-sm sm:text-base">Advertiser Support</h4>
+                <p className="text-xs sm:text-sm text-muted-foreground">Easy permit applications and marketplace access</p>
               </div>
-              <div className="p-4 bg-secondary rounded-lg">
-                <h4 className="font-semibold text-foreground mb-2">Business Compliance</h4>
-                <p className="text-sm text-muted-foreground">Simple registration and digital permits</p>
+              <div className="p-3 sm:p-4 bg-secondary rounded-lg">
+                <h4 className="font-semibold text-foreground mb-2 text-sm sm:text-base">Business Compliance</h4>
+                <p className="text-xs sm:text-sm text-muted-foreground">Simple registration and digital permits</p>
               </div>
             </div>
           </CardContent>

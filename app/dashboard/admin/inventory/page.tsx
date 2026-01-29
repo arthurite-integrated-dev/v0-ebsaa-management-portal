@@ -55,37 +55,37 @@ export default function BillboardInventoryPage() {
     <div className="space-y-6">
       {/* Header */}
       <div>
-        <h1 className="text-3xl font-bold text-foreground flex items-center gap-2">
-          <MapPin className="w-8 h-8 text-primary" />
+        <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground flex items-center gap-2">
+          <MapPin className="w-6 sm:w-8 h-6 sm:h-8 text-primary" />
           Billboard Inventory
         </h1>
-        <p className="text-muted-foreground mt-2">Manage all signage structures across Ebonyi State</p>
+        <p className="text-sm sm:text-base text-muted-foreground mt-2">Manage all signage structures across Ebonyi State</p>
       </div>
 
       {/* Stats */}
-      <div className="grid grid-cols-4 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <Card>
           <CardContent className="pt-6">
             <p className="text-sm font-medium text-muted-foreground">Total Billboards</p>
-            <p className="text-3xl font-bold text-primary mt-2">{stats.total}</p>
+            <p className="text-2xl sm:text-3xl font-bold text-primary mt-2">{stats.total}</p>
           </CardContent>
         </Card>
         <Card>
           <CardContent className="pt-6">
             <p className="text-sm font-medium text-muted-foreground">Occupied</p>
-            <p className="text-3xl font-bold text-green-600 mt-2">{stats.occupied}</p>
+            <p className="text-2xl sm:text-3xl font-bold text-green-600 mt-2">{stats.occupied}</p>
           </CardContent>
         </Card>
         <Card>
           <CardContent className="pt-6">
             <p className="text-sm font-medium text-muted-foreground">Available</p>
-            <p className="text-3xl font-bold text-blue-600 mt-2">{stats.free}</p>
+            <p className="text-2xl sm:text-3xl font-bold text-blue-600 mt-2">{stats.free}</p>
           </CardContent>
         </Card>
         <Card>
           <CardContent className="pt-6">
             <p className="text-sm font-medium text-muted-foreground">In Maintenance</p>
-            <p className="text-3xl font-bold text-yellow-600 mt-2">{stats.maintenance}</p>
+            <p className="text-2xl sm:text-3xl font-bold text-yellow-600 mt-2">{stats.maintenance}</p>
           </CardContent>
         </Card>
       </div>
@@ -96,7 +96,7 @@ export default function BillboardInventoryPage() {
           <CardTitle>Filter & Search</CardTitle>
         </CardHeader>
         <CardContent className="space-y-4">
-          <div className="flex gap-4">
+          <div className="flex flex-col sm:flex-row gap-4">
             <div className="flex-1">
               <div className="relative">
                 <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
@@ -108,7 +108,7 @@ export default function BillboardInventoryPage() {
                 />
               </div>
             </div>
-            <div className="flex gap-2">
+            <div className="flex gap-2 flex-wrap sm:flex-nowrap">
               <select
                 value={filterStatus}
                 onChange={(e) => setFilterStatus(e.target.value)}

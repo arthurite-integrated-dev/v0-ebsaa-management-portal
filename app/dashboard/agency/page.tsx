@@ -116,25 +116,25 @@ export default function AgencyDashboard() {
     <div className="p-6 sm:p-8 space-y-8">
       {/* Header */}
       <div>
-        <h1 className="text-3xl font-bold text-foreground">Agency Portal</h1>
-        <p className="text-muted-foreground mt-2">Manage your signage installations, find new sites, and track permits</p>
+        <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground">Agency Portal</h1>
+        <p className="text-sm sm:text-base text-muted-foreground mt-2">Manage your signage installations, find new sites, and track permits</p>
       </div>
 
       {/* Metrics */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {metrics.map((metric, index) => {
           const IconComponent = metric.icon
           return (
             <Card key={index} className="border border-border">
               <CardContent className="pt-6">
-                <div className="flex items-start justify-between">
-                  <div>
-                    <p className="text-sm text-muted-foreground mb-1">{metric.label}</p>
-                    <p className="text-2xl font-bold text-foreground">{metric.value}</p>
+                <div className="flex items-start justify-between gap-4">
+                  <div className="flex-1">
+                    <p className="text-xs sm:text-sm text-muted-foreground mb-1">{metric.label}</p>
+                    <p className="text-xl sm:text-2xl font-bold text-foreground">{metric.value}</p>
                     <p className="text-xs text-muted-foreground mt-2">{metric.change}</p>
                   </div>
-                  <div className="p-3 rounded-lg bg-amber-50">
-                    <IconComponent className="w-6 h-6 text-amber-600" />
+                  <div className="p-2 sm:p-3 rounded-lg bg-amber-50 flex-shrink-0">
+                    <IconComponent className="w-5 sm:w-6 h-5 sm:h-6 text-amber-600" />
                   </div>
                 </div>
               </CardContent>
@@ -146,12 +146,12 @@ export default function AgencyDashboard() {
       {/* Tabs Section */}
       <Card className="border border-border">
         <CardHeader>
-          <CardTitle>Management Hub</CardTitle>
-          <CardDescription>View your installations, browse the marketplace, and manage applications</CardDescription>
+          <CardTitle className="text-xl sm:text-2xl">Management Hub</CardTitle>
+          <CardDescription className="text-xs sm:text-sm">View your installations, browse the marketplace, and manage applications</CardDescription>
         </CardHeader>
         <CardContent>
           <Tabs defaultValue="installations" className="w-full">
-            <TabsList className="grid w-full grid-cols-3">
+            <TabsList className="grid w-full grid-cols-1 sm:grid-cols-3 gap-2">
               <TabsTrigger value="installations">My Installations</TabsTrigger>
               <TabsTrigger value="marketplace">Marketplace</TabsTrigger>
               <TabsTrigger value="applications">Applications</TabsTrigger>

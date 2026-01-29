@@ -84,17 +84,17 @@ export default function BusinessOwnerDashboard() {
     <div className="p-6 sm:p-8 space-y-8">
       {/* Header */}
       <div>
-        <h1 className="text-3xl font-bold text-foreground">Business Owner Portal</h1>
-        <p className="text-muted-foreground mt-2">Register and manage your in-premise signage</p>
+        <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground">Business Owner Portal</h1>
+        <p className="text-sm sm:text-base text-muted-foreground mt-2">Register and manage your in-premise signage</p>
       </div>
 
       {/* Quick Stats */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
         {metrics.map((metric, index) => (
           <Card key={index} className="border border-border">
-            <CardContent className="pt-6">
-              <p className="text-2xl font-bold text-foreground">{metric.value}</p>
-              <p className="text-sm text-muted-foreground mt-2">{metric.label}</p>
+            <CardContent className="pt-4 sm:pt-6">
+              <p className="text-xl sm:text-2xl font-bold text-foreground">{metric.value}</p>
+              <p className="text-xs sm:text-sm text-muted-foreground mt-2">{metric.label}</p>
             </CardContent>
           </Card>
         ))}
@@ -103,11 +103,11 @@ export default function BusinessOwnerDashboard() {
       {/* Main Content Tabs */}
       <Card className="border border-border">
         <CardHeader>
-          <CardTitle>Management Center</CardTitle>
+          <CardTitle className="text-xl sm:text-2xl">Management Center</CardTitle>
         </CardHeader>
         <CardContent>
           <Tabs defaultValue="signage" className="w-full">
-            <TabsList className="grid w-full grid-cols-3">
+            <TabsList className="grid w-full grid-cols-1 sm:grid-cols-3 gap-2">
               <TabsTrigger value="signage">My Signage</TabsTrigger>
               <TabsTrigger value="permits">Permits</TabsTrigger>
               <TabsTrigger value="compliance">Compliance</TabsTrigger>

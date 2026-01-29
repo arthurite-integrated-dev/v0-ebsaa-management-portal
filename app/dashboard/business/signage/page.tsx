@@ -70,14 +70,14 @@ export default function MySignagePage() {
   return (
     <div className="p-6 sm:p-8 space-y-8">
       {/* Header */}
-      <div className="flex items-start justify-between">
+      <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-bold text-foreground">My Signage</h1>
-          <p className="text-muted-foreground mt-2">Manage all your in-premise signage registrations</p>
+          <h1 className="text-2xl sm:text-3xl font-bold text-foreground">My Signage</h1>
+          <p className="text-sm sm:text-base text-muted-foreground mt-2">Manage all your in-premise signage registrations</p>
         </div>
         <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
           <DialogTrigger asChild>
-            <Button className="bg-primary text-primary-foreground hover:bg-primary/90 gap-2">
+            <Button className="bg-primary text-primary-foreground hover:bg-primary/90 gap-2 w-full sm:w-auto">
               <Plus className="w-4 h-4" />
               Register New Signage
             </Button>
