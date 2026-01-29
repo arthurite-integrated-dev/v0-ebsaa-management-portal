@@ -140,7 +140,7 @@ export default function SpecializedApplicationsPage() {
           </TabsList>
 
           {/* Mobile Branding Tab */}
-          <TabsContent value="mobile" className="p-6 sm:p-8 space-y-8 p-6">
+          <TabsContent value="mobile" className="space-y-6 p-6">
             <div>
               <h3 className="text-lg font-semibold text-foreground mb-4">Mobile Branding Applications</h3>
               <div className="space-y-4">
@@ -198,7 +198,7 @@ export default function SpecializedApplicationsPage() {
           </TabsContent>
 
           {/* Temporary Ads Tab */}
-          <TabsContent value="temporary" className="p-6 sm:p-8 space-y-8 p-6">
+          <TabsContent value="temporary" className="space-y-6 p-6">
             <div>
               <h3 className="text-lg font-semibold text-foreground mb-4">Temporary Advertisements</h3>
               <div className="space-y-4">
@@ -248,7 +248,7 @@ export default function SpecializedApplicationsPage() {
           </TabsContent>
 
           {/* Street Furniture Tab */}
-          <TabsContent value="furniture" className="p-6 sm:p-8 space-y-8 p-6">
+          <TabsContent value="furniture" className="space-y-6 p-6">
             <div>
               <h3 className="text-lg font-semibold text-foreground mb-4">Street Furniture Inventory</h3>
               <div className="space-y-4">
@@ -293,7 +293,7 @@ export default function SpecializedApplicationsPage() {
           </TabsContent>
 
           {/* Development Boards Tab */}
-          <TabsContent value="development" className="p-6 sm:p-8 space-y-8 p-6">
+          <TabsContent value="development" className="space-y-6 p-6">
             <div>
               <h3 className="text-lg font-semibold text-foreground mb-4">Development Boards Registration</h3>
               <div className="space-y-4">
